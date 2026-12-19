@@ -12,7 +12,7 @@ vijeq - rgb clamp for color values, in Python
 ## Running it
 
 ```sh
-python -m vijeq sample.color
+python3 src/main.py sample.color
 ```
 
 From code:
